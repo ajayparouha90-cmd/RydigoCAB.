@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RydigoCAB - 24x7 Cab Service</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#000,#1a1a1a);
+    color: white;
+}
+
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: orange;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #ccc;
+}
+
+section {
+    padding: 25px 15px;
+    text-align: center;
+}
+
+h2 {
+    color: orange;
+}
+
+input {
+    width: 90%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit-btn {
+    background: orange;
+    color: black;
+}
+
+.call-btn {
+    background: orange;
+    color: black;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: white;
+}
+
+.insta-btn {
+    background: #E1306C;
+    color: white;
+}
+
+footer {
+    background: black;
+    padding: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: gray;
+}
+
+/* Floating WhatsApp */
+.float-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+</style>
+
+<script>
+function sendBooking() {
+    var name = document.getElementById("bname").value;
+    var phone = document.getElementById("bphone").value;
+    var pickup = document.getElementById("pickup").value;
+    var drop = document.getElementById("drop").value;
+
+    var message = "🚖 *New Booking - RydigoCAB*%0A%0A"
+        + "Name: " + name + "%0A"
+        + "Phone: " + phone + "%0A"
+        + "Pickup: " + pickup + "%0A"
+        + "Drop: " + drop;
+
+    window.open("https://wa.me/918103703330?text=" + message, "_blank");
+}
+
+function sendDriver() {
+    var name = document.getElementById("dname").value;
+    var phone = document.getElementById("dphone").value;
+    var vehicle = document.getElementById("vehicle").value;
+
+    var message = "🚖 *Driver Application - RydigoCAB*%0A%0A"
+        + "Name: " + name + "%0A"
+        + "Phone: " + phone + "%0A"
+        + "Vehicle: " + vehicle;
+
+    window.open("https://wa.me/918103703330?text=" + message, "_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">🚖 RydigoCAB</div>
+<div class="tagline">Fast | Safe | Reliable Ride</div>
+</header>
+
+<section>
+<h2>Book Your Ride</h2>
+<input type="text" id="bname" placeholder="Your Name" required><br>
+<input type="tel" id="bphone" placeholder="Phone Number" required><br>
+<input type="text" id="pickup" placeholder="Pickup Location" required><br>
+<input type="text" id="drop" placeholder="Drop Location" required><br>
+<button class="submit-btn" onclick="sendBooking()">Book Now</button>
+</section>
+
+<section>
+<h2>Join as Driver</h2>
+<input type="text" id="dname" placeholder="Driver Name" required><br>
+<input type="tel" id="dphone" placeholder="Phone Number" required><br>
+<input type="text" id="vehicle" placeholder="Vehicle Type" required><br>
+<button class="submit-btn" onclick="sendDriver()">Apply Now</button>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+
+<a href="tel:8103703330">
+<button class="call-btn">📞 Call Now</button>
+</a>
+<br><br>
+
+<a href="https://wa.me/918103703330">
+<button class="whatsapp-btn">📲 WhatsApp</button>
+</a>
+<br><br>
+
+<a href="https://instagram.com/rydigoCAB" target="_blank">
+<button class="insta-btn">📸 Follow on Instagram</button>
+</a>
+
+</section>
+
+<a href="https://wa.me/918103703330" class="float-whatsapp">💬</a>
+
+<footer>
+24x7 Cab Service – Raipur | Bilaspur | Chhattisgarh  
+© 2026 RydigoCAB. All Rights Reserved.
+</footer>
+
+</body>
+</html>
